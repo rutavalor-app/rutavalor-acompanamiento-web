@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://rvsalufadckpcbgbgjrr.supabase.co; frame-src https://www.openstreetmap.org; script-src 'self'; style-src 'self'; img-src 'self' data:">
+  <meta http-equiv="Cache-Control" content="no-store">
+  <title>RutaValor | Seguimiento SOS</title>
+  <link rel="stylesheet" href="./styles.css?v=20261117-sos1">
+  <script src="./app.js?v=20261117-sos1" defer></script>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="eyebrow">RUTAVALOR · SEGURIDAD</div>
+      <h1>Seguimiento de alerta SOS</h1>
+      <p>Consulta la última ubicación registrada del conductor durante una alerta activa.</p>
+    </header>
+    <section class="panel" aria-live="polite">
+      <div id="status" class="status">Validando acceso…</div>
+      <p id="detail" class="detail">Comprobando el enlace privado.</p>
+      <p id="updated" class="updated" hidden></p>
+    </section>
+    <section id="location" class="panel" hidden>
+      <h2>Ubicación del conductor</h2>
+      <div id="map" class="map"><p class="detail">Esperando ubicación…</p></div>
+      <div class="actions">
+        <a id="openMaps" class="action" target="_blank" rel="noopener noreferrer" hidden>Abrir en Google Maps</a>
+        <button id="refresh" type="button" class="secondary">Actualizar ubicación</button>
+      </div>
+      <p class="help">Si se pierde la conexión del teléfono, conservaremos la última ubicación registrada. La posición puede no ser en tiempo real.</p>
+    </section>
+    <section class="panel">
+      <div class="actions">
+        <button id="share" type="button" class="secondary">Compartir este enlace</button>
+        <button id="copy" type="button" class="secondary">Copiar enlace</button>
+      </div>
+      <p class="help">Enlace privado: compártelo solo con personas que puedan ayudar. Cuando el conductor finalice el SOS, dejará de mostrar su ubicación.</p>
+      <p id="copyStatus" class="detail" aria-live="polite"></p>
+    </section>
+  </main>
+</body>
+</html>
